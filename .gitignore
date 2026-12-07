@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+src/main/resources/db.properties
+src/main/resources/ai.properties
